@@ -1,0 +1,129 @@
+{
+  "version": 1,
+  "units": "m and rad",
+  "source_urdf": "drpbench_snapshots\\oarbot_silver_robot_description.urdf",
+  "reference_frame": "oarbot_silver/j2n6s300_link_base",
+  "capsule_convention": "local_rpy rotates capsule +Z; half_length is half the cylinder segment, excluding hemispherical caps",
+  "source_geometry": "visual meshes; fingers shown but not automatically fitted; camera excluded",
+  "primitives": [
+    {
+      "name": "j2n6s300_link_1_auto",
+      "parent_link": "oarbot_silver/j2n6s300_link_1",
+      "kind": "capsule",
+      "local_position": [
+        0.0,
+        -0.0039,
+        -0.0607
+      ],
+      "local_rpy": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "radius": 0.049,
+      "half_length": 0.065
+    },
+    {
+      "name": "j2n6s300_link_2_auto",
+      "parent_link": "oarbot_silver/j2n6s300_link_2",
+      "kind": "capsule",
+      "local_position": [
+        -0.0005,
+        -0.205,
+        -0.01
+      ],
+      "local_rpy": [
+        -1.5631168780861215,
+        0.0,
+        -0.0006981317007977319
+      ],
+      "radius": 0.0485,
+      "half_length": 0.205
+    },
+    {
+      "name": "j2n6s300_link_3_auto",
+      "parent_link": "oarbot_silver/j2n6s300_link_3",
+      "kind": "capsule",
+      "local_position": [
+        -0.0001,
+        0.095,
+        -0.0025
+      ],
+      "local_rpy": [
+        -1.5058700786207075,
+        0.0,
+        0.00034906585039886593
+      ],
+      "radius": 0.048,
+      "half_length": 0.1
+    },
+    {
+      "name": "j2n6s300_link_4_auto",
+      "parent_link": "oarbot_silver/j2n6s300_link_4",
+      "kind": "capsule",
+      "local_position": [
+        -0.0001,
+        -0.0075,
+        -0.024
+      ],
+      "local_rpy": [
+        -0.3673918075448064,
+        0.02111848394913139,
+        -0.008028514559173916
+      ],
+      "radius": 0.0385,
+      "half_length": 0.03185
+    },
+    {
+      "name": "j2n6s300_link_5_auto",
+      "parent_link": "oarbot_silver/j2n6s300_link_5",
+      "kind": "capsule",
+      "local_position": [
+        -0.0001,
+        -0.012,
+        -0.036
+      ],
+      "local_rpy": [
+        -0.3673918075448064,
+        0.02111848394913139,
+        -0.008028514559173916
+      ],
+      "radius": 0.0424,
+      "half_length": 0.026849999999999978
+    },
+    {
+      "name": "j2n6s300_link_6_auto",
+      "parent_link": "oarbot_silver/j2n6s300_link_6",
+      "kind": "capsule",
+      "local_position": [
+        0.0001,
+        -0.006,
+        -0.02
+      ],
+      "local_rpy": [
+        0.08168140899333462,
+        0.00017453292519943296,
+        0.0
+      ],
+      "radius": 0.0481,
+      "half_length": 0.06774999999999995
+    },
+    {
+      "name": "existing_end_effector",
+      "parent_link": "oarbot_silver/j2n6s300_link_6",
+      "kind": "capsule",
+      "local_position": [
+        0.0,
+        0.0,
+        -0.02
+      ],
+      "local_rpy": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "radius": 0.06,
+      "half_length": 0.06775
+    }
+  ]
+}
